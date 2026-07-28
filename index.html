@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Victor Jane — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Victor Jane — front-end developer skilled in HTML, CSS, JavaScript, and the command line." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== my heading===== -->
+  <header class="site-header">
+    <div class="terminal-frame">
+      <div class="terminal-titlebar">
+        <span class="dot dot-red"></span>
+        <span class="dot dot-yellow"></span>
+        <span class="dot dot-green"></span>
+        <span class="terminal-path">welcome...</span>
+      </div>
+
+      <div class="terminal-body header-content">
+        <p class="prompt-line">
+          <span class="prompt-user"></span><span class="prompt-symbol"></span>
+          <span class="typed-command">Hello, my name is </span>
+        </p>
+        <h1 class="site-name">Victor Jane</h1>
+        <p class="site-tagline">I am currently a student at  Moringa School &middot; pursuing Software Engineering.</p>
+
+        <a
+          class="github-link"
+          href="https://github.com/malukivictor"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Visit Victor Jane's GitHub profile"
+        >
+          <svg class="github-icon" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true">
+            <path fill="currentColor"/>
+          </svg>
+          github.com/malukivictor
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== small bio section with brief  intro ===== -->
+    <section id="about" class="section about-section" aria-labelledby="about-heading">
+      <p class="section-eyebrow"></p>
+      <h2 id="about-heading" class="section-heading">About Me</h2>
+
+      <div class="about-grid">
+        <div class="about-bio">
+          <p>
+            Hi, I'm Victor. I am an up and coming developer looking to build clean, functional and scalable interfaces that look towards solving real world problems.
+            I am sharpening my front-end fundamentals and learning by shipping small, real projects as part of my learning journey.
+          </p>
+        </div>
+
+        <div class="about-skills">
+          <h3 class="skills-heading">Skills</h3>
+          <ul class="skills-list">
+            <li class="skill-tag">
+              <span class="skill-prompt">&gt;</span> HTML
+            </li>
+            <li class="skill-tag">
+              <span class="skill-prompt">&gt;</span> CSS
+            </li>
+            <li class="skill-tag">
+              <span class="skill-prompt">&gt;</span> JavaScript
+            </li>
+                  </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== link minimum 2 projects here with calc kwanza and 1 moreTBD ===== -->
+    <section id="projects" class="section projects-section" aria-labelledby="projects-heading">
+      <p class="section-eyebrow"></p>
+      <h2 id="projects-heading" class="section-heading">Projects</h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-card-header">
+            <span class="folder-icon" aria-hidden="true">&#128193;</span>
+            <h3 class="project-title">Calculator</h3>
+          </div>
+          <p class="project-description">
+            A simple, functional calculator built to practice core JavaScript logic,
+            DOM manipulation and testing.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <a
+            class="project-link"
+            href="https://github.com/malukivictor/calculator.git"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View repository &rarr;
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card-header">
+            <span class="folder-icon" aria-hidden="true">&#128193;</span>
+            <h3 class="project-title">Aimbreakers</h3>
+          </div>
+          <p class="project-description">
+            A closer look at a work in progress aimed at building a tight-knit gaming community built aroung in-game highlights, gaming news and irl tournaments.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+          </div>
+          <a class="project-link"
+            href=""
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View repository &rarr;
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Victor Jane.</p>
+  </footer>
+
+</body>
+</html>
